@@ -6,50 +6,159 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Page Not Found — J. R. Mercer</title>
   <meta name="theme-color" content="#0b0f14">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <!-- Self-contained styles so 404 renders cleanly from any nested URL depth -->
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --surface: #151d27;
+      --ink: #eef2f6;
+      --ink-soft: #b6c2cf;
+      --muted: #7f91a3;
+      --line: #263240;
+      --rain: #7c97ae;
+      --red: #d63029;
+      --red-bright: #ef443c;
+      --amber: #dba13a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(ellipse 60% 55% at 75% 25%, rgba(124, 151, 174, 0.15), transparent 65%),
+        radial-gradient(ellipse 40% 35% at 20% 80%, rgba(214, 48, 41, 0.12), transparent 65%),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: var(--amber); text-decoration: none; }
+    .wrap { max-width: 1160px; width: 100%; margin: 0 auto; padding: 0 24px; }
+    .wrap-narrow { max-width: 760px; width: 100%; margin: 0 auto; padding: 0 24px; }
+    header {
+      background: rgba(11, 15, 20, 0.92);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 20px;
+    }
+    .brand { display: flex; flex-direction: column; color: var(--ink); line-height: 1.05; }
+    .brand-name {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10.5px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rain);
+      margin-top: 3px;
+    }
+    nav { display: flex; align-items: center; gap: 22px; }
+    nav a {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+    }
+    nav a:hover { color: #ffffff; }
+    main { flex: 1; display: flex; align-items: center; padding: 90px 0; }
+    .eyebrow {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--red-bright);
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(40px, 6vw, 64px);
+      font-weight: 800;
+      line-height: 1.08;
+      margin: 0 0 18px;
+      color: #ffffff;
+    }
+    p { color: var(--ink-soft); font-size: 17px; margin: 0 0 28px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 14px 24px;
+      border-radius: 3px;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--red); color: #ffffff; }
+    .btn-primary:hover { background: var(--red-bright); }
+    .btn-amber { background: var(--amber); color: #11151b; }
+    .btn-amber:hover { background: #eab551; }
+    .btn-ghost { border-color: var(--line); color: var(--ink); }
+    .btn-ghost:hover { border-color: var(--rain); color: #ffffff; }
+    footer {
+      border-top: 1px solid var(--line);
+      background: #070a0e;
+      padding: 24px 0;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
 </head>
 <body>
-  <header class="site-header">
+  <header>
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="/thriller-site-preview/">
         <span class="brand-name">J. R. Mercer</span>
         <span class="brand-sub">Pacific Northwest Crime Thrillers</span>
       </a>
-      <nav class="nav-links" style="display:flex" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="books.html">Books</a>
-        <a href="free-story.html" class="nav-cta">Free Short Story</a>
+      <nav aria-label="Main navigation">
+        <a href="/thriller-site-preview/">Home</a>
+        <a href="/thriller-site-preview/books.html">Books</a>
+        <a href="/thriller-site-preview/free-story.html">Free Short Story</a>
       </nav>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" style="padding:110px 0;">
-      <div class="wrap-narrow">
-        <p class="eyebrow eyebrow-red">Error 404 · Cold Trail</p>
-        <h1>Case File Not Found</h1>
-        <p class="hero-copy" style="margin-top:16px;">
-          The page you looked for has moved or does not exist. Start back on the homepage, browse the Detective Caleb North books, or claim the free prequel short story.
-        </p>
-        <div class="btn-row">
-          <a href="index.html" class="btn btn-primary">Back to Home</a>
-          <a href="books.html" class="btn btn-ghost">Browse Books</a>
-          <a href="free-story.html" class="btn btn-amber">Get the Free Short Story</a>
-        </div>
+  <main>
+    <div class="wrap-narrow">
+      <p class="eyebrow">Error 404 · Cold Trail</p>
+      <h1>Case File Not Found</h1>
+      <p>
+        The page you looked for has moved or does not exist. Head back to the homepage, browse the Detective Caleb North books, or claim the free prequel short story.
+      </p>
+      <div class="btn-row">
+        <a href="/thriller-site-preview/" class="btn btn-primary">Back to Home</a>
+        <a href="/thriller-site-preview/books.html" class="btn btn-ghost">Browse Books</a>
+        <a href="/thriller-site-preview/free-story.html" class="btn btn-amber">Get the Free Short Story</a>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-bottom" style="padding-top:0;">
-        <span>&copy; 2026 J. R. Mercer. All rights reserved.</span>
-        <span><a href="privacy.html">Privacy Policy</a></span>
-      </div>
+  <footer>
+    <div class="wrap footer-row">
+      <span>&copy; 2026 J. R. Mercer. All rights reserved.</span>
+      <span><a href="/thriller-site-preview/privacy.html">Privacy Policy</a></span>
     </div>
   </footer>
 </body>
