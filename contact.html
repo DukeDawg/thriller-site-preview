@@ -5,27 +5,27 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact — J. R. Mercer</title>
+  <meta name="description" content="Contact J. R. Mercer for reader notes, newsletter help, review inquiries, media requests, or rights questions.">
+  <meta name="theme-color" content="#0b0f14">
+  <meta property="og:title" content="Contact — J. R. Mercer">
+  <meta property="og:description" content="Send a message to J. R. Mercer regarding the Detective Caleb North thriller series.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="preview-ribbon">
-    <div class="wrap">
-      <span><strong>Design Prototype — Concept A (Commercial Bestseller)</strong> · Contact Page</span>
-      <span class="switch-links">
-        <a href="../concept-b-noir/contact.html">View Contact in Concept B</a>
-        <a href="../index.html">Compare Both</a>
-      </span>
-    </div>
-  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="index.html">
         <span class="brand-name">J. R. Mercer</span>
-        <span class="brand-sub">Crime &amp; Detective Thrillers</span>
+        <span class="brand-sub">Pacific Northwest Crime Thrillers</span>
       </a>
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false">Menu</button>
       <nav class="nav-links" data-nav-links aria-label="Main navigation">
@@ -33,37 +33,37 @@
         <a href="books.html">Books</a>
         <a href="about.html">About</a>
         <a href="contact.html" class="active">Contact</a>
-        <a href="index.html#free-story" class="nav-cta">Free Short Story</a>
+        <a href="free-story.html" class="nav-cta">Free Short Story</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow">Get in Touch</p>
+        <p class="eyebrow">Direct Line</p>
         <h1>Contact J. R. Mercer</h1>
-        <p>Reader notes, review inquiries, rights questions, or newsletter help—send a message below.</p>
+        <p>Reader notes, newsletter questions, review requests, or rights and media inquiries.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap contact-grid">
         <div class="panel">
-          <p class="eyebrow">Send a Message</p>
-          <h2 style="font-size:32px;margin-bottom:20px;">Reader &amp; Inquiry Form</h2>
-          <form data-demo-form="contact">
+          <p class="eyebrow eyebrow-amber">Send a Note</p>
+          <h2 style="font-size:32px;margin-bottom:22px;">Reader &amp; Inquiry Form</h2>
+          <form data-demo-form="contact" data-contact-slot="cloudflare-pages-function">
             <div class="field-group">
-              <label for="a-name">Your Name</label>
-              <input id="a-name" type="text" placeholder="Jane Reader" required>
+              <label for="c-name">Your Name</label>
+              <input id="c-name" name="name" type="text" placeholder="Jane Reader" required>
             </div>
             <div class="field-group">
-              <label for="a-email">Email Address</label>
-              <input id="a-email" type="email" placeholder="you@example.com" required>
+              <label for="c-email">Email Address</label>
+              <input id="c-email" name="email" type="email" placeholder="you@example.com" required>
             </div>
             <div class="field-group">
-              <label for="a-topic">Topic</label>
-              <select id="a-topic">
+              <label for="c-topic">Topic</label>
+              <select id="c-topic" name="topic">
                 <option>Reader Note</option>
                 <option>Free Short Story / Newsletter Help</option>
                 <option>Media, Podcast, or Interview</option>
@@ -71,11 +71,11 @@
               </select>
             </div>
             <div class="field-group">
-              <label for="a-msg">Message</label>
-              <textarea id="a-msg" rows="5" placeholder="Write your message here..." required></textarea>
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" name="message" rows="5" placeholder="Write your message here..." required></textarea>
             </div>
-            <div class="turnstile-slot">
-              <strong>Spam Protection Slot:</strong> Cloudflare Turnstile widget connects here at launch.
+            <div class="turnstile-slot" data-turnstile-slot>
+              SPAM PROTECTION SLOT: Dark Cloudflare Turnstile widget connects here at launch.
             </div>
             <button type="submit" class="btn btn-primary">Send Message</button>
             <div class="form-status" data-form-status role="status" aria-live="polite"></div>
@@ -85,15 +85,15 @@
         <aside class="panel">
           <div class="info-block">
             <h3>Direct Email (Placeholder)</h3>
-            <p><code>author@placeholderdomain.com</code><br>Will point to your pen-name domain via Cloudflare Email Routing.</p>
+            <p><code>author@placeholderdomain.com</code><br>Will route through Cloudflare Email Routing once the pen-name domain is registered.</p>
           </div>
           <div class="info-block">
             <h3>Free Short Story</h3>
-            <p>Looking for <em>The First Call</em>? Claim your free copy on the <a href="index.html#free-story">homepage reader list</a>.</p>
+            <p>Looking for <em>The First Call</em>? Download your free copy on the <a href="free-story.html">free short story page</a>.</p>
           </div>
           <div class="info-block">
-            <h3>Rights &amp; Media</h3>
-            <p>For translation, audio, press, or ARC review team inquiries, select Rights or Media in the form.</p>
+            <h3>Rights &amp; Press</h3>
+            <p>Select Media or Rights in the form for translation, audio, press, or early review team inquiries.</p>
           </div>
           <div class="info-block">
             <h3>Follow (Planned)</h3>
@@ -109,33 +109,35 @@
       <div class="footer-grid">
         <div>
           <div class="footer-brand">J. R. Mercer</div>
-          <p>Fast-paced Oregon crime thrillers featuring Major Crimes Detective Caleb North.</p>
+          <p>Pacific Northwest crime thrillers starring Oregon State Police Major Crimes Detective Caleb North.</p>
         </div>
         <div>
           <h4>Navigate</h4>
           <ul class="footer-list">
             <li><a href="index.html">Home</a></li>
             <li><a href="books.html">Books &amp; Reading Order</a></li>
+            <li><a href="free-story.html">Free Short Story</a></li>
             <li><a href="about.html">About J. R. Mercer</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div>
-          <h4>Readers &amp; Retail (Planned)</h4>
+          <h4>Readers &amp; Retail</h4>
           <ul class="footer-list">
-            <li><a href="index.html#free-story">Free Short Story</a></li>
-            <li><a href="books.html">Amazon Author Page (TBD)</a></li>
+            <li><a href="free-story.html">Claim <em>The First Call</em> Free</a></li>
+            <li><a href="books.html#book-one">Amazon Author Page (TBD)</a></li>
             <li><a href="books.html">Goodreads (TBD)</a></li>
             <li><a href="books.html">BookBub (TBD)</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 J. R. Mercer (Placeholder Name). All rights reserved.</span>
-        <span>Concept A Prototype · <a href="../index.html" style="color:#fff">Back to Comparison</a></span>
+        <span>&copy; 2026 J. R. Mercer. All rights reserved.</span>
+        <span><a href="privacy.html">Privacy Policy</a></span>
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* Concept B: Dark Pacific Northwest Noir Style */
+/* Standalone Concept B: Dark Pacific Northwest Noir Author Website */
 :root {
   --bg: #0b0f14;
   --bg-2: #111720;
@@ -33,40 +33,39 @@ body {
 img { max-width: 100%; display: block; }
 a { color: var(--amber); text-decoration: none; }
 a:hover { color: #f3bd5b; }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--amber);
+  color: #11151b;
+  padding: 10px 16px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  z-index: 100;
+}
+.skip-link:focus { left: 12px; top: 12px; }
 
 .wrap {
   max-width: var(--max);
   margin: 0 auto;
   padding: 0 24px;
 }
-
-/* Preview utility ribbon */
-.preview-ribbon {
-  background: #06090c;
-  color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  letter-spacing: 0.04em;
-  border-bottom: 1px solid var(--line);
-}
-.preview-ribbon .wrap {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-  padding-top: 8px;
-  padding-bottom: 8px;
-}
-.preview-ribbon strong { color: var(--ink); }
-.preview-ribbon a {
-  color: var(--amber);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.preview-ribbon .switch-links {
-  display: flex;
-  gap: 16px;
+.wrap-narrow {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 24px;
 }
 
 /* Header */
@@ -74,7 +73,7 @@ a:hover { color: #f3bd5b; }
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(11, 15, 20, 0.9);
+  background: rgba(11, 15, 20, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -133,7 +132,8 @@ a:hover { color: #f3bd5b; }
   border-bottom: 0;
   font-weight: 600;
 }
-.nav-links a.nav-cta:hover {
+.nav-links a.nav-cta:hover,
+.nav-links a.nav-cta.active {
   background: var(--red-bright);
   color: #ffffff;
 }
@@ -202,6 +202,7 @@ h1, h2, h3 {
 .btn-amber:hover {
   background: #eab551;
   color: #11151b;
+  transform: translateY(-1px);
 }
 .btn-ghost {
   background: transparent;
@@ -302,7 +303,7 @@ h1, h2, h3 {
 }
 .book-frame:hover { transform: translateY(-4px); }
 
-/* Dossier Free Short Story Box */
+/* Sections & Magnet Card */
 .section {
   padding: 86px 0;
 }
@@ -371,6 +372,52 @@ h1, h2, h3 {
 }
 .form-status.is-visible { display: block; }
 
+/* Dedicated Free Story Landing Page */
+.landing-hero {
+  padding: 72px 0 88px;
+  background:
+    radial-gradient(ellipse 55% 50% at 25% 30%, rgba(219, 161, 58, 0.14), transparent 65%),
+    radial-gradient(ellipse 50% 45% at 85% 75%, rgba(214, 48, 41, 0.12), transparent 65%),
+    linear-gradient(180deg, #0b0f14 0%, #10161f 100%);
+  border-bottom: 1px solid var(--line);
+}
+.landing-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.landing-hero h1 {
+  font-size: clamp(38px, 5.2vw, 60px);
+  margin-bottom: 16px;
+}
+.check-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 28px;
+  display: grid;
+  gap: 10px;
+}
+.check-list li {
+  position: relative;
+  padding-left: 24px;
+  color: var(--ink);
+  font-size: 15.5px;
+}
+.check-list li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+}
+.landing-form-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--amber);
+  padding: 28px;
+  max-width: 620px;
+}
+
 /* Section Head */
 .section-head {
   display: flex;
@@ -390,7 +437,7 @@ h1, h2, h3 {
   max-width: 600px;
 }
 
-/* Casefile Pillars */
+/* Pillars */
 .pillars-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -493,7 +540,7 @@ h1, h2, h3 {
   flex: 1;
 }
 
-/* Bio */
+/* Bio & FAQ */
 .bio-grid {
   display: grid;
   grid-template-columns: 310px 1fr;
@@ -514,6 +561,39 @@ h1, h2, h3 {
   color: var(--ink-soft);
   font-size: 16.5px;
   margin: 0 0 16px;
+}
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 18px 22px;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  color: #ffffff;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-mono);
+  color: var(--amber);
+  font-size: 20px;
+}
+.faq-item[open] summary::after { content: "−"; }
+.faq-item p {
+  margin: 12px 0 0;
+  color: var(--ink-soft);
+  font-size: 15.5px;
 }
 
 /* Inner Page Hero */
@@ -649,6 +729,15 @@ h1, h2, h3 {
   font-size: 15px;
 }
 
+/* Legal / Privacy prose */
+.prose h2 {
+  font-size: 26px;
+  margin: 34px 0 10px;
+}
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose li { color: var(--ink-soft); }
+.prose ul { padding-left: 20px; }
+
 /* Modal */
 .modal-backdrop {
   position: fixed;
@@ -721,6 +810,7 @@ h1, h2, h3 {
 
 @media (max-width: 920px) {
   .hero-grid,
+  .landing-grid,
   .magnet-card,
   .pillars-grid,
   .books-grid,
@@ -733,7 +823,7 @@ h1, h2, h3 {
   }
   .book-frame { max-width: 280px; }
   .magnet-cover { max-width: 210px; }
-  .magnet-card, .book-detail, .panel { padding: 26px; }
+  .magnet-card, .book-detail, .panel, .landing-form-box { padding: 26px; }
   .section-head { flex-direction: column; align-items: flex-start; }
 }
 

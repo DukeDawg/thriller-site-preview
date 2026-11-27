@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="J. R. Mercer — Detective Caleb North Crime Thrillers social preview card">
+  <defs>
+    <linearGradient id="ogbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f14"/>
+      <stop offset="60%" stop-color="#131c26"/>
+      <stop offset="100%" stop-color="#0a0e13"/>
+    </linearGradient>
+    <radialGradient id="ogglow" cx="78%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#d63029" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0b0f14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogbg)"/>
+  <rect width="1200" height="630" fill="url(#ogglow)"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#d63029"/>
+  <rect x="64" y="64" width="1072" height="502" fill="none" stroke="#263240" stroke-width="1.5"/>
+  <text x="116" y="176" fill="#dba13a" font-family="monospace" font-size="20" font-weight="600" letter-spacing="6">PACIFIC NORTHWEST CRIME THRILLERS</text>
+  <text x="116" y="294" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="94" font-weight="700" letter-spacing="4">J. R. MERCER</text>
+  <rect x="116" y="328" width="220" height="4" fill="#d63029"/>
+  <text x="116" y="400" fill="#eef2f6" font-family="Georgia, serif" font-style="italic" font-size="34">The Detective Caleb North Thriller Series</text>
+  <text x="116" y="468" fill="#95a4b3" font-family="system-ui, sans-serif" font-size="24">Short chapters. Relentless suspense. Claim the free prequel short story.</text>
+  <text x="116" y="534" fill="#64748b" font-family="monospace" font-size="16" letter-spacing="3">PLACEHOLDER SOCIAL SHARE CARD</text>
+</svg>
