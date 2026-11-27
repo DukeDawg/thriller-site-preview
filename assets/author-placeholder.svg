@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Placeholder author portrait">
+  <defs>
+    <linearGradient id="portbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#202833"/>
+      <stop offset="100%" stop-color="#0f141a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#portbg)"/>
+  <circle cx="300" cy="248" r="92" fill="#323e4d"/>
+  <path d="M130 620 C138 470, 212 404, 300 404 C388 404, 462 470, 470 620 Z" fill="#323e4d"/>
+  <rect x="36" y="36" width="528" height="648" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <text x="300" y="654" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="15" letter-spacing="3">AUTHOR PHOTO PLACEHOLDER</text>
+</svg>

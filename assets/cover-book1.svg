@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-label="The Subscriber - Caleb North Book One placeholder cover">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="52%" stop-color="#1c2733"/>
+      <stop offset="78%" stop-color="#2e3b47"/>
+      <stop offset="100%" stop-color="#090d11"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="50%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#a8bac9" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0b1017" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="redbar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8f1515"/>
+      <stop offset="50%" stop-color="#d62828"/>
+      <stop offset="100%" stop-color="#8f1515"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="900" fill="url(#sky)"/>
+  <rect width="600" height="900" fill="url(#mist)"/>
+  <!-- Subtle rain streaks -->
+  <g stroke="#cbd5e1" stroke-opacity="0.14" stroke-width="1">
+    <line x1="90" y1="0" x2="60" y2="300"/>
+    <line x1="210" y1="40" x2="170" y2="420"/>
+    <line x1="360" y1="0" x2="315" y2="380"/>
+    <line x1="510" y1="60" x2="465" y2="460"/>
+    <line x1="150" y1="300" x2="110" y2="700"/>
+    <line x1="440" y1="260" x2="390" y2="740"/>
+  </g>
+  <!-- Distant Oregon Coast Range treeline silhouette -->
+  <path d="M0 640 L45 595 L72 622 L118 575 L155 612 L205 568 L242 604 L292 580 L330 615 L388 560 L435 602 L485 570 L535 608 L572 585 L600 612 L600 900 L0 900 Z" fill="#0d131a" opacity="0.88"/>
+  <!-- Wet highway converging into fog -->
+  <path d="M286 620 L314 620 L430 900 L170 900 Z" fill="#0a0e13"/>
+  <path d="M298 630 L302 630 L307 900 L293 900 Z" fill="#d9a441" opacity="0.45" stroke-dasharray="18 22"/>
+  <!-- Red glow on horizon -->
+  <ellipse cx="300" cy="618" rx="64" ry="12" fill="#d62828" opacity="0.45"/>
+  <circle cx="294" cy="618" r="3" fill="#ff5a52"/>
+  <circle cx="306" cy="618" r="3" fill="#ff5a52"/>
+  <!-- Top series tag -->
+  <text x="300" y="76" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="6">A CALEB NORTH THRILLER</text>
+  <!-- Author Name -->
+  <text x="300" y="170" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="700" letter-spacing="4">J. R.</text>
+  <text x="300" y="246" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="700" letter-spacing="6">MERCER</text>
+  <rect x="170" y="274" width="260" height="4" fill="url(#redbar)"/>
+  <!-- Book Title -->
+  <text x="300" y="425" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" letter-spacing="10">THE</text>
+  <text x="300" y="494" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="900" letter-spacing="4">SUBSCRIBER</text>
+  <!-- Tagline -->
+  <text x="300" y="544" text-anchor="middle" fill="#e04f46" font-family="Georgia, serif" font-style="italic" font-size="21">Forty obituaries. Forty living targets.</text>
+  <!-- Bottom Book One marker -->
+  <rect x="200" y="795" width="200" height="32" rx="2" fill="#b91c1c"/>
+  <text x="300" y="817" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="4">BOOK ONE</text>
+  <text x="300" y="864" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12" letter-spacing="2">PLACEHOLDER COVER ART</text>
+</svg>
